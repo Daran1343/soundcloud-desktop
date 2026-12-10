@@ -1,0 +1,9 @@
+{
+    "appId":  "com.sonora.player",
+    "webDir":  "www",
+    "appName":  "Sonora",
+    "server":  {
+                   "androidScheme":  "https",
+                   "iosScheme":  "https"
+               }
+}
